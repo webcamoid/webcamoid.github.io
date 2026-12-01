@@ -10,7 +10,7 @@
 
         imageDialog = document.createElement("dialog");
         imageDialog.className = "effect-image-dialog";
-        imageDialog.setAttribute("aria-label", "Effect preview");
+        imageDialog.setAttribute("aria-label", "Image preview");
 
         var closeButton = document.createElement("button");
         closeButton.className = "effect-image-dialog-close";
@@ -42,16 +42,41 @@
         return imageDialog;
     }
 
-    function openEffectImage(effect, imageUrl)
+    function openImage(imageUrl, altText, captionText)
     {
         var dialog = getImageDialog();
         var image = dialog.querySelector(".effect-image-dialog-image");
         var caption = dialog.querySelector(".effect-image-dialog-caption");
 
         image.src = imageUrl;
-        image.alt = effect.description;
-        caption.textContent = effect.description;
+        image.alt = altText;
+        caption.textContent = captionText;
         dialog.showModal();
+    }
+
+    function openEffectImage(effect, imageUrl)
+    {
+        openImage(imageUrl, effect.description, effect.description);
+    }
+
+    function initFeatureImages()
+    {
+        document.querySelectorAll(".feature-image-link").forEach(function (link) {
+            var img = link.querySelector("img");
+            var card = link.closest(".feature-card");
+            var title = card ? card.querySelector(".feature-title") : null;
+
+            link.addEventListener("click", function (event) {
+                event.preventDefault();
+
+                if (!img || !img.complete || !img.naturalWidth)
+                    return;
+
+                openImage(img.currentSrc || img.src,
+                          img.alt,
+                          title ? title.textContent : img.alt);
+            });
+        });
     }
 
     function createTag(label, className)
@@ -63,7 +88,7 @@
         return tag;
     }
 
-    function createEffectCard(effect, stableVersion)
+    function createEffectCard(effect)
     {
         var article = document.createElement("article");
         article.className = "effect-card";
@@ -113,12 +138,8 @@
         tags.appendChild(createTag(effect.category === "basic" ? "Basic" : "Extra plugin",
                                    effect.category === "extra" ? "effect-tag-premium" : ""));
 
-        if (effect.stable && effect.stable_channel === "public-source")
-            tags.appendChild(createTag(stableVersion + " public source", ""));
-        else if (effect.stable && effect.stable_channel === "paid-binaries")
-            tags.appendChild(createTag(stableVersion + " extra plugin", "effect-tag-premium"));
-        else
-            tags.appendChild(createTag("Development build", "effect-tag-development"));
+        if (!effect.stable)
+            tags.appendChild(createTag("Daily Build", "effect-tag-development"));
 
         content.appendChild(tags);
         link.appendChild(imageBox);
@@ -128,7 +149,7 @@
         return article;
     }
 
-    function renderEffects(container, effects, limit, stableVersion)
+    function renderEffects(container, effects, limit)
     {
         container.textContent = "";
         var selected = effects.slice(0, limit || effects.length);
@@ -142,7 +163,7 @@
         }
 
         selected.forEach(function (effect) {
-            container.appendChild(createEffectCard(effect, stableVersion));
+            container.appendChild(createEffectCard(effect));
         });
     }
 
@@ -201,10 +222,15 @@
             })
             .then(function (data) {
                 var effects = data.effects || [];
-                var stableVersion = data.stable_reference && data.stable_reference.version || "Stable";
+                var sortedEffects = effects.slice().sort(function (a, b) {
+                    return a.description.localeCompare(b.description, "en", {
+                        sensitivity: "base",
+                        numeric: true
+                    });
+                });
 
                 if (preview)
-                    renderEffects(preview, selectPreviewEffects(effects), undefined, stableVersion);
+                    renderEffects(preview, selectPreviewEffects(effects));
 
                 if (!catalogue)
                     return;
@@ -214,7 +240,7 @@
 
                 function applyFilter()
                 {
-                    var visible = effects.filter(function (effect) {
+                    var visible = sortedEffects.filter(function (effect) {
                         if (activeFilter === "basic" || activeFilter === "extra")
                             return effect.category === activeFilter;
 
@@ -224,10 +250,18 @@
                         return true;
                     });
 
-                    renderEffects(catalogue, visible, undefined, stableVersion);
+                    renderEffects(catalogue, visible);
                 }
 
                 if (filters) {
+                    var hasDevelopment = effects.some(function (effect) {
+                        return !effect.stable;
+                    });
+                    var developmentButton = filters.querySelector('[data-filter="development"]');
+
+                    if (!hasDevelopment && developmentButton)
+                        developmentButton.remove();
+
                     filters.querySelectorAll("[data-filter]").forEach(function (button) {
                         button.addEventListener("click", function () {
                             activeFilter = button.dataset.filter;
@@ -257,8 +291,14 @@
             });
     }
 
-    if (document.readyState === "loading")
-        document.addEventListener("DOMContentLoaded", loadEffects);
-    else
+    function init()
+    {
+        initFeatureImages();
         loadEffects();
+    }
+
+    if (document.readyState === "loading")
+        document.addEventListener("DOMContentLoaded", init);
+    else
+        init();
 })();

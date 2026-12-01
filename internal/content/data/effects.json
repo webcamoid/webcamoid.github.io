@@ -1,13 +1,7 @@
 {
     "schema_version": 4,
     "stable_reference": {
-        "version": "9.4.0",
-        "public_repository_commit": "b6e2c65",
-        "private_repository_commit": "1c448b6"
-    },
-    "development_reference": {
-        "public_repository_branch": "master",
-        "private_repository_branch": "main"
+        "version": "10.0.0"
     },
     "effects": [
         {
@@ -78,7 +72,7 @@
             "image": "/theme/images/effects/Edge.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "paid-binaries"
+            "stable_channel": "public-source"
         },
         {
             "id": "Emboss",
@@ -88,7 +82,7 @@
             "image": "/theme/images/effects/Emboss.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "paid-binaries"
+            "stable_channel": "public-source"
         },
         {
             "id": "Flip",
@@ -118,7 +112,7 @@
             "image": "/theme/images/effects/GrayScale.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "paid-binaries"
+            "stable_channel": "public-source"
         },
         {
             "id": "Invert",
@@ -128,7 +122,7 @@
             "image": "/theme/images/effects/Invert.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "paid-binaries"
+            "stable_channel": "public-source"
         },
         {
             "id": "Normalize",
@@ -148,7 +142,7 @@
             "image": "/theme/images/effects/Pixelate.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "paid-binaries"
+            "stable_channel": "public-source"
         },
         {
             "id": "SwapRB",
@@ -178,7 +172,7 @@
             "image": "/theme/images/effects/Vignette.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "paid-binaries"
+            "stable_channel": "public-source"
         },
         {
             "id": "Zoom",
@@ -217,8 +211,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/AudioMeter.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "AudioWarp",
@@ -227,8 +221,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/AudioWarp.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Cartoon",
@@ -268,7 +262,7 @@
             "image": "/theme/images/effects/ColorFilter.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "ColorKey",
@@ -278,7 +272,7 @@
             "image": "/theme/images/effects/ColorKey.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "ColorReplace",
@@ -288,7 +282,7 @@
             "image": "/theme/images/effects/ColorReplace.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "ColorTap",
@@ -298,7 +292,7 @@
             "image": "/theme/images/effects/ColorTap.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "ColorTransform",
@@ -308,7 +302,7 @@
             "image": "/theme/images/effects/ColorTransform.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Convolve",
@@ -318,7 +312,7 @@
             "image": "/theme/images/effects/Convolve.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Cube",
@@ -327,8 +321,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/Cube.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "DelayGrab",
@@ -338,7 +332,7 @@
             "image": "/theme/images/effects/DelayGrab.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Denoise",
@@ -348,7 +342,7 @@
             "image": "/theme/images/effects/Denoise.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Dice",
@@ -367,8 +361,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/DiscoBall.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Distort",
@@ -378,7 +372,7 @@
             "image": "/theme/images/effects/Distort.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Dizzy",
@@ -388,7 +382,7 @@
             "image": "/theme/images/effects/Dizzy.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Equalize",
@@ -398,7 +392,7 @@
             "image": "/theme/images/effects/Equalize.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "FaceDetect",
@@ -408,7 +402,7 @@
             "image": "/theme/images/effects/FaceDetect.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "FaceTrack",
@@ -428,7 +422,7 @@
             "image": "/theme/images/effects/FalseColor.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Fire",
@@ -448,7 +442,7 @@
             "image": "/theme/images/effects/FrameOverlap.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "FreezeFrame",
@@ -457,8 +451,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/FreezeFrame.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Glitch",
@@ -467,8 +461,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/Glitch.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Halftone",
@@ -478,7 +472,7 @@
             "image": "/theme/images/effects/Halftone.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Hypnotic",
@@ -498,7 +492,7 @@
             "image": "/theme/images/effects/Implode.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Kaleidoscope",
@@ -507,8 +501,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/Kaleidoscope.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "LensDistortion",
@@ -517,8 +511,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/LensDistortion.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Life",
@@ -528,7 +522,7 @@
             "image": "/theme/images/effects/Life.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Matrix",
@@ -548,7 +542,7 @@
             "image": "/theme/images/effects/MatrixTransform.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Nervous",
@@ -558,7 +552,7 @@
             "image": "/theme/images/effects/Nervous.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "OilPaint",
@@ -568,7 +562,7 @@
             "image": "/theme/images/effects/OilPaint.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Otsu",
@@ -588,7 +582,7 @@
             "image": "/theme/images/effects/Photocopy.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Quark",
@@ -598,7 +592,7 @@
             "image": "/theme/images/effects/Quark.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Radar",
@@ -607,8 +601,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/Radar.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Radiactive",
@@ -628,7 +622,7 @@
             "image": "/theme/images/effects/Ripple.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Saturated",
@@ -638,7 +632,7 @@
             "image": "/theme/images/effects/Saturated.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "ScanLines",
@@ -648,7 +642,7 @@
             "image": "/theme/images/effects/ScanLines.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Shagadelic",
@@ -658,7 +652,7 @@
             "image": "/theme/images/effects/Shagadelic.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Swirl",
@@ -677,8 +671,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/Temple.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Tetromino",
@@ -687,8 +681,8 @@
             "repository": "webcamoid/WebcamoidPrivate",
             "image": "/theme/images/effects/Tetromino.webp",
             "development_build": true,
-            "stable": false,
-            "stable_channel": null
+            "stable": true,
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Warhol",
@@ -708,7 +702,7 @@
             "image": "/theme/images/effects/Warp.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         },
         {
             "id": "Wave",
@@ -718,7 +712,7 @@
             "image": "/theme/images/effects/Wave.webp",
             "development_build": true,
             "stable": true,
-            "stable_channel": "public-source"
+            "stable_channel": "paid-binaries"
         }
     ]
 }

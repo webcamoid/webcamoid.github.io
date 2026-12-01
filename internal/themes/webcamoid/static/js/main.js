@@ -6,49 +6,6 @@ function copyToClipBoard(elementId)
     navigator.clipboard.writeText(textInput.value);
 }
 
-function slidesControlClicked(event)
-{
-    var screenshots = document.getElementById("preview");
-
-    if (!screenshots)
-        return;
-
-    var controls = document.getElementsByClassName("slides-control");
-
-    for (var i = 0; i < controls.length; i++) {
-        controls[i].className = controls[i].className.replace(" slides-control-selected", "");
-        screenshots.children[i].className = screenshots.children[i].className.replace(" screenshot-selected", "");
-
-        if (controls[i] == event.target) {
-            controls[i].className += " slides-control-selected";
-            screenshots.children[i].className += " screenshot-selected";
-        }
-    }
-}
-
-function advanceSlide()
-{
-    var screenshots = document.getElementById("preview");
-
-    if (!screenshots)
-        return;
-
-    var controls = document.getElementsByClassName("slides-control");
-
-    for (var i = 0; i < controls.length; i++) {
-        var cur = controls[i].className.indexOf(" slides-control-selected") >= 0;
-        controls[i].className = controls[i].className.replace(" slides-control-selected", "");
-        screenshots.children[i].className = screenshots.children[i].className.replace(" screenshot-selected", "");
-
-        if (cur) {
-            var next = (i + 1) % controls.length;
-            controls[next].className += " slides-control-selected";
-            screenshots.children[next].className += " screenshot-selected";
-            i++;
-        }
-    }
-}
-
 /* Detects the user's operating system from the browser. Returns
    "windows", "linux", "android" or null (unknown / unsupported,
    e.g. macOS, iOS). Shared by the hero download button and every
@@ -70,6 +27,21 @@ function detectOS()
         return "linux";
 
     return null;
+}
+
+/* Shows the virtual camera driver downloads only when Linux is selected
+   in the main Webcamoid download card. */
+function updateVirtualCameraDownloads()
+{
+    var appCard = document.getElementById("app-download-card");
+    var vcamDownloads = document.getElementById("vcam-downloads");
+
+    if (!appCard || !vcamDownloads)
+        return;
+
+    var selected = appCard.querySelector('[role=option][aria-selected="true"]');
+
+    vcamDownloads.hidden = !selected || selected.dataset.os !== "linux";
 }
 
 /* Points the hero download button at the matching package for the
@@ -116,7 +88,7 @@ function initPlatformSelects()
         var options = select.querySelectorAll("[role=option]");
         var button = card.querySelector(".download-card-button");
 
-        (function (select, trigger, list, iconSlot, labelSlot, options, button) {
+        (function (card, select, trigger, list, iconSlot, labelSlot, options, button) {
             function selectOption(option)
             {
                 iconSlot.innerHTML = option.querySelector("svg").outerHTML;
@@ -127,6 +99,9 @@ function initPlatformSelects()
 
                 for (var i = 0; i < options.length; i++)
                     options[i].setAttribute("aria-selected", options[i] == option ? "true" : "false");
+
+                if (card.id === "app-download-card")
+                    updateVirtualCameraDownloads();
             }
 
             function closeList()
@@ -184,7 +159,7 @@ function initPlatformSelects()
             }
 
             selectOption(matched || options[0]);
-        })(select, trigger, list, iconSlot, labelSlot, options, button);
+        })(card, select, trigger, list, iconSlot, labelSlot, options, button);
     }
 }
 
@@ -221,14 +196,6 @@ function main()
 
     if (!ssfound)
         return;
-
-    var controls = document.getElementsByClassName("slides-control");
-
-    for (var i = 0; i < controls.length; i++)
-        controls[i].addEventListener("click", slidesControlClicked);
-
-    if (controls.length > 0)
-        setInterval(advanceSlide, 5000);
 
     setupDownloadButton();
     initPlatformSelects();

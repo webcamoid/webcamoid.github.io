@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+            <title>Webcamoid blog: Webcamoid 10.0.0 is here</title>
+            <meta charset="UTF-8" />
+            <meta http-equiv="Content-Type"
+                  content="text/html; charset=UTF-8">
+            <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes">
+            <meta name="description"
+                  content="Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app." />
+            <link rel="shortcut icon"
+                  type="image/png"
+                  href="/theme/images/icons/favicon.png"/>
+            <link rel="stylesheet"
+                  href="/theme/css/main.css" />
+            <script src="/theme/js/main.js"></script>
+
+    <link rel="canonical" href="https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Webcamoid 10.0.0 is here",
+        "description": "Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app.",
+        "datePublished": "2026-12-08T00:00:00+01:00",
+        "url": "https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/",
+        "mainEntityOfPage": "https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/",
+        "author": {
+            "@type": "Person",
+            "name": "admin"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Webcamoid, The ultimate webcam suite!"
+        }
+    }
+    </script>
+
+            <!-- Open Graph / Twitter Card. Each page only needs to define
+                 title/meta_description (and og_image, if different from
+                 the site's default logo) once; these tags just reuse
+                 those same blocks so the text/URLs are never duplicated. -->
+            <meta property="og:type" content="website" />
+            <meta property="og:site_name" content="Webcamoid, The ultimate webcam suite!" />
+            <meta property="og:title" content="Webcamoid blog: Webcamoid 10.0.0 is here" />
+            <meta property="og:description" content="Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app." />
+            <meta property="og:url" content="https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/" />
+            <meta property="og:image" content="https://webcamoid.github.io/theme/images/icons/webcamoid.png" />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:title" content="Webcamoid blog: Webcamoid 10.0.0 is here" />
+            <meta name="twitter:description" content="Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app." />
+            <meta name="twitter:image" content="https://webcamoid.github.io/theme/images/icons/webcamoid.png" />
+
+                <link href="/feeds/all.atom.xml"
+                      type="application/atom+xml"
+                      rel="alternate"
+                      title="Webcamoid blog: Webcamoid 10.0.0 is here Atom Feed" />
+
+                <link href="/feeds/all.rss.xml"
+                      type="application/rss+xml"
+                      rel="alternate"
+                      title="Webcamoid blog: Webcamoid 10.0.0 is here RSS Feed" />
+            <meta name="ocs-site-verification"
+                  content="633b316f3ac4c8cd47436d1ae9c7a9ad" />
+            <meta name="google-adsense-account"
+            content="ca-pub-4948478398401542">
+    </head>
+    <body onload="main();">
+        <div id="contents-wrapper">
+            <header id="header-main">
+                <a id="homepage-link" href="/">
+                    <img id="webcamoid-logo"
+                         src="/theme/images/icons/webcamoid.png"
+                         alt="Webcamoid"
+                         title="Webcamoid"
+                         width="64"
+                         height="64" />
+                    <div id="project-title">
+                        <h1 id="project-name">Webcamoid</h1>
+                        <h2 id="project-description">The ultimate video capture suite!</h2>
+                    </div>
+                </a>
+                <div id="menu">
+                    <div id="menu-container">
+                        <div id="menu-button">
+                            <div class="menu-button-line"></div>
+                            <div class="menu-button-line"></div>
+                            <div class="menu-button-line"></div>
+                        </div>
+                        <h1 id="menu-title">Links</h1>
+                        <ul id="menu-links" class="nolist">
+                            <li><a href="/blog">Blog</a></li>
+                            <li><a href="/#downloads">Downloads</a></li>
+                            <li><a href="/effects/">Effects</a></li>
+                            <li><a target="_blank"
+                                   href="https://github.com/webcamoid/webcamoid/wiki">Wiki</a></li>
+                            <li><a target="_blank"
+                                   href="https://github.com/webcamoid/webcamoid/issues">Issues</a></li>
+                            <li><a href="/donations">Donate</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+    <section id="blog-articles">
+        <p><a href="/blog">&laquo; Webcamoid blog</a></p>
+
+        <article class="blog-article">
+            <header>
+                <p class="post-date">2026/12/08</p>
+                <h1 class="entry-title">Webcamoid 10.0.0 is here</h1>
+            </header>
+            <div class="post-contents">
+                <p>This is the biggest release of Webcamoid so far. We rebuilt how video is composed, reworked how recording and streaming are configured, and added ten new effects along the way. Here is what's new.</p>
+<h2>The headline: a real multi-source canvas</h2>
+<p>Webcamoid is no longer limited to one video source at a time. You can now show <strong>cameras, screens, files, images, text and solid colors together</strong> on a common canvas, composed on the GPU by a brand new OpenGL compositor.</p>
+<ul>
+<li><strong>Layout editor:</strong> move, resize, rotate and stack your sources, with snapping to positions and angles. Each source also gets its own opacity and aspect ratio mode.</li>
+<li><strong>Composition panel:</strong> choose the canvas orientation, resolution and color, set the output resolution independently from the canvas, and configure the frame rate, asynchronous read and output buffers.</li>
+<li><strong>Effects where you want them:</strong> apply effects to a single source or to the whole canvas, and let the effects chain rotate automatically (sequentially or randomly, at an interval you choose).</li>
+<li><strong>Audio per source:</strong> associate an audio input to each video source. Audio-reactive effects get their sound from it or from the audio mix, and Webcamoid warns you when there is no video source or no audio input.</li>
+</ul>
+<h2>Network camera, ONVIF style</h2>
+<p>Local streaming is now presented as a <strong>network camera</strong>. Under the hood it is an ONVIF (Profile S) server with WS-Discovery, so ONVIF clients can find it by themselves. It serves:</p>
+<ul>
+<li>RTSP (RTP over UDP or TCP)</li>
+<li>MJPEG</li>
+<li>Fragmented MP4 and WebM over HTTP</li>
+<li>A web page to watch the streams from any browser</li>
+</ul>
+<p>You can set the ports, enable authentication, copy the URL with one click, and follow the built-in instructions to use it as a camera in <strong>Windows 10 and 11</strong>. If there is no input, the streams keep running with your placeholder image (or noise) and silence. Stream keys, passwords and tokens are also masked in the streaming logs.</p>
+<h2>New sources</h2>
+<ul>
+<li><strong>Text source:</strong> styled text with font, colors, outline, shadow, border and background. Pick a speech, thought or shout balloon, or load the text from a file that reloads whenever it changes.</li>
+<li><strong>Color source:</strong> a solid color with configurable alpha.</li>
+</ul>
+<h2>One place for encoding settings</h2>
+<p>Recording, streaming and local streaming now share the same <strong>encoding settings</strong>: generic codec selection with hardware encoders, per-encoder options, MJPEG quality, keyframe interval and audio sampling rate. The old per-output format dialogs are gone.</p>
+<h2>Eleven new effects</h2>
+<p>Audio Level Meter, Audio Radial Warp, Cube, Disco Ball, Freeze Frame (still and loop modes), Glitch (with datamosh), Kaleidoscope, Lens Distortion, Radar, Temple and Tetromino.</p>
+<p>We also moved Edge, Emboss, GrayScale, Invert, Pixelate and Vignette from ExtraPlugins to the base plugins, so <strong>everybody</strong> gets them. In the other direction, 28 effects moved to ExtraPlugins and were ported to the OpenGL pipeline. The Rotate, Opacity and FpsControl effects are retired, replaced by per-source rotation and opacity and the canvas frame rate.</p>
+<h2>Daily builds for sponsors</h2>
+<p>Sponsors can now get the latest development builds without leaving the app:</p>
+<ul>
+<li>Sign in with your GitHub account (Device Flow, no client secret involved).</li>
+<li>Webcamoid detects newer builds and downloads them with size and checksum verification.</li>
+<li>Installing or running the new version always asks for confirmation first, so you never lose a recording or stream by accident.</li>
+<li>Your session is stored in the system keyring: Credential Manager on Windows, Keychain on macOS (when the binary is signed), Secret Service on Linux and BSD.</li>
+</ul>
+<p>Not a sponsor yet? The Updates panel has a link to become one.</p>
+<h2>Smaller improvements</h2>
+<ul>
+<li>Media gallery with <strong>video thumbnails</strong>, a confirmation before deleting pictures, and an option to open them externally.</li>
+<li><strong>Language selector</strong> and an option to show the current FPS in the title bar.</li>
+<li>A button to <strong>reset any effect</strong> to its default values.</li>
+<li>Plugin names and descriptions can now be translated.</li>
+<li>Faster startup thanks to a cache of video encoder probing results.</li>
+<li>Better audio and video synchronization: all outputs now share a single monotonic clock.</li>
+<li>Lower CPU/GPU usage in face tracking.</li>
+<li>A new turbulence option and new defaults for the Fire effect.</li>
+<li>If no camera is found, Webcamoid falls back to screen capture.</li>
+<li>Optional use of FFmpeg's libswscale for video frame conversion.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>Screen capture on Windows now falls back to <code>QScreen::grabWindow()</code> when DXGI output duplication fails.</li>
+<li>Fixed shader precision and compilation errors on OpenGL ES (Android) in the Aging, Fire and Otsu effects.</li>
+<li>Settings entries now update when the UI language changes.</li>
+</ul>
+<h2>Platform notes</h2>
+<p><strong>Android</strong></p>
+<ul>
+<li>Updates from the daily builds channel can be installed from the app.</li>
+<li>Hardware encoders are detected through the MediaCodec API.</li>
+</ul>
+<p><strong>Windows</strong></p>
+<ul>
+<li>Builds now use the MSYS2 CLANG64 environment and Mesa.</li>
+<li>The DirectShow virtual camera is gone: use the network camera instead.</li>
+<li>The 32-bit build has been dropped.</li>
+</ul>
+<p><strong>macOS</strong></p>
+<ul>
+<li>The installer waits for Webcamoid to be closed before finishing the installation.</li>
+</ul>
+<h2>What was removed</h2>
+<ul>
+<li>DirectShow virtual camera (Windows), replaced by the network camera.</li>
+<li>libuvc video capture plugin.</li>
+<li>Android NDK Media source, encoder and muxer plugins.</li>
+<li>QtIFW installer output format.</li>
+</ul>
+<h2>Thank you</h2>
+<p>Thanks to everyone who tested, reported bugs and translated. The translations were updated for this release, and there is now an English source file to make life easier for translators.</p>
+<p>Want to support the project and get daily builds? <strong>Become a sponsor:</strong> <a href="https://github.com/sponsors/hipersayanX">https://github.com/sponsors/hipersayanX</a></p>
+<p>Happy streaming!</p>
+            </div>
+        </article>
+    </section>
+            <div id="footer-separator">
+            </div>
+            <footer id="page-footer">
+                <p id="pelican-notice">
+                    Site powered by <a target="_blank" href="https://getpelican.com/">Pelican</a>.
+                </p>
+                <p id="legals">
+                    Linux is a trademark of Linus Torvalds<br />
+                    Windows is a trademark of Microsoft Corporation<br />
+                    Mac is a trademark of Apple Inc.
+                </p>
+            </footer>
+        </div>
+    </body>
+</html>
