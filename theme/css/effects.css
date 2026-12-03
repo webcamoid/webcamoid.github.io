@@ -8,10 +8,6 @@
     padding: 64px 48px;
 }
 
-#plans {
-    border-top: 1px solid var(--color-main-hi);
-}
-
 .plans-header,
 .effects-header,
 .effects-preview-header {

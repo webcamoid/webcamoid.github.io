@@ -671,9 +671,6 @@ pre {
     background-color: hsl(0, 0%, 12%);
     background-color: var(--color-back-base);
     padding: 64px 48px;
-    -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
-    -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
-    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75);
 }
 
 .downloads-header {
