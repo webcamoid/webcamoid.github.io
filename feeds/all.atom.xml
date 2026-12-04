@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Webcamoid, The ultimate webcam suite!</title><link href="https://webcamoid.github.io/" rel="alternate"/><link href="https://webcamoid.github.io/feeds/all.atom.xml" rel="self"/><id>https://webcamoid.github.io/</id><updated>2026-12-08T00:00:00+01:00</updated><entry><title>Webcamoid 10.0.0 is here</title><link href="https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/" rel="alternate"/><published>2026-12-08T00:00:00+01:00</published><updated>2026-12-08T00:00:00+01:00</updated><author><name>admin</name></author><id>tag:webcamoid.github.io,2026-12-08:/posts/2026/12/08/webcamoid-1000-is-here/</id><summary type="html">&lt;p&gt;Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is the biggest release of Webcamoid so far. We rebuilt how video is composed, reworked how recording and streaming are configured, and added ten new effects along the way. Here is what's new.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Webcamoid, The ultimate webcam suite!</title><link href="https://webcamoid.github.io/" rel="alternate"/><link href="https://webcamoid.github.io/feeds/all.atom.xml" rel="self"/><id>https://webcamoid.github.io/</id><updated>2026-12-08T00:00:00+01:00</updated><entry><title>Webcamoid 10.0.0 is here</title><link href="https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/" rel="alternate"/><published>2026-12-08T00:00:00+01:00</published><updated>2026-12-08T00:00:00+01:00</updated><author><name>admin</name></author><id>tag:webcamoid.github.io,2026-12-08:/posts/2026/12/08/webcamoid-1000-is-here/</id><summary type="html">&lt;p&gt;Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is the biggest release of Webcamoid so far. Video composition has been completely redesigned, recording and streaming configuration have been unified, and eleven new effects have been added along the way. Here is what's new.&lt;/p&gt;
 &lt;h2&gt;The headline: a real multi-source canvas&lt;/h2&gt;
 &lt;p&gt;Webcamoid is no longer limited to one video source at a time. You can now show &lt;strong&gt;cameras, screens, files, images, text and solid colors together&lt;/strong&gt; on a common canvas, composed on the GPU by a brand new OpenGL compositor.&lt;/p&gt;
 &lt;ul&gt;
@@ -8,6 +8,12 @@
 &lt;li&gt;&lt;strong&gt;Effects where you want them:&lt;/strong&gt; apply effects to a single source or to the whole canvas, and let the effects chain rotate automatically (sequentially or randomly, at an interval you choose).&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Audio per source:&lt;/strong&gt; associate an audio input to each video source. Audio-reactive effects get their sound from it or from the audio mix, and Webcamoid warns you when there is no video source or no audio input.&lt;/li&gt;
 &lt;/ul&gt;
+&lt;div class="img-preview"&gt;
+    &lt;a href="/images/20261208-1/01%20-%20Video%20composition.webp"&gt;
+        &lt;img src="/images/20261208-1/01%20-%20Video%20composition.webp" alt="Video composition" title="Video composition" /&gt;
+    &lt;/a&gt;
+&lt;/div&gt;
+
 &lt;h2&gt;Network camera, ONVIF style&lt;/h2&gt;
 &lt;p&gt;Local streaming is now presented as a &lt;strong&gt;network camera&lt;/strong&gt;. Under the hood it is an ONVIF (Profile S) server with WS-Discovery, so ONVIF clients can find it by themselves. It serves:&lt;/p&gt;
 &lt;ul&gt;
@@ -17,16 +23,29 @@
 &lt;li&gt;A web page to watch the streams from any browser&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;You can set the ports, enable authentication, copy the URL with one click, and follow the built-in instructions to use it as a camera in &lt;strong&gt;Windows 10 and 11&lt;/strong&gt;. If there is no input, the streams keep running with your placeholder image (or noise) and silence. Stream keys, passwords and tokens are also masked in the streaming logs.&lt;/p&gt;
+&lt;div class="img-preview"&gt;
+    &lt;a href="/images/20261208-1/02%20-%20Network%20camera.webp"&gt;
+        &lt;img src="/images/20261208-1/02%20-%20Network%20camera.webp" alt="Network camera" title="Network camera" /&gt;
+    &lt;/a&gt;
+&lt;/div&gt;
+
 &lt;h2&gt;New sources&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Text source:&lt;/strong&gt; styled text with font, colors, outline, shadow, border and background. Pick a speech, thought or shout balloon, or load the text from a file that reloads whenever it changes.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Color source:&lt;/strong&gt; a solid color with configurable alpha.&lt;/li&gt;
 &lt;/ul&gt;
+&lt;div class="img-preview"&gt;
+    &lt;a href="/images/20261208-1/03%20-%20Color%20and%20text%20sources.webp"&gt;
+        &lt;img src="/images/20261208-1/03%20-%20Color%20and%20text%20sources.webp" alt="Color and text sources" title="Color and text sources" /&gt;
+    &lt;/a&gt;
+&lt;/div&gt;
+
 &lt;h2&gt;One place for encoding settings&lt;/h2&gt;
 &lt;p&gt;Recording, streaming and local streaming now share the same &lt;strong&gt;encoding settings&lt;/strong&gt;: generic codec selection with hardware encoders, per-encoder options, MJPEG quality, keyframe interval and audio sampling rate. The old per-output format dialogs are gone.&lt;/p&gt;
 &lt;h2&gt;Eleven new effects&lt;/h2&gt;
-&lt;p&gt;Audio Level Meter, Audio Radial Warp, Cube, Disco Ball, Freeze Frame (still and loop modes), Glitch (with datamosh), Kaleidoscope, Lens Distortion, Radar, Temple and Tetromino.&lt;/p&gt;
-&lt;p&gt;We also moved Edge, Emboss, GrayScale, Invert, Pixelate and Vignette from ExtraPlugins to the base plugins, so &lt;strong&gt;everybody&lt;/strong&gt; gets them. In the other direction, 28 effects moved to ExtraPlugins and were ported to the OpenGL pipeline. The Rotate, Opacity and FpsControl effects are retired, replaced by per-source rotation and opacity and the canvas frame rate.&lt;/p&gt;
+&lt;p&gt;Eleven new effects are now available: Audio Level Meter, Audio Radial Warp, Cube, Disco Ball, Freeze Frame (still and loop modes), Glitch (with datamosh), Kaleidoscope, Lens Distortion, Radar, Temple and Tetromino.&lt;/p&gt;
+&lt;p&gt;Edge, Emboss, GrayScale, Invert, Pixelate and Vignette have also moved from ExtraPlugins to the base plugins, making them available to everyone. Meanwhile, 28 effects have moved to ExtraPlugins and have been ported to the OpenGL pipeline.&lt;/p&gt;
+&lt;p&gt;The Rotate, Opacity and FpsControl effects have been retired, replaced by per-source rotation and opacity controls and the canvas frame rate.&lt;/p&gt;
 &lt;h2&gt;Daily builds for sponsors&lt;/h2&gt;
 &lt;p&gt;Sponsors can now get the latest development builds without leaving the app:&lt;/p&gt;
 &lt;ul&gt;
@@ -36,6 +55,12 @@
 &lt;li&gt;Your session is stored in the system keyring: Credential Manager on Windows, Keychain on macOS (when the binary is signed), Secret Service on Linux and BSD.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Not a sponsor yet? The Updates panel has a link to become one.&lt;/p&gt;
+&lt;div class="img-preview"&gt;
+    &lt;a href="/images/20261208-1/04%20-%20Sponsors%20updates.webp"&gt;
+        &lt;img src="/images/20261208-1/04%20-%20Sponsors%20updates.webp" alt="Sponsors updates" title="Sponsors updates" /&gt;
+    &lt;/a&gt;
+&lt;/div&gt;
+
 &lt;h2&gt;Smaller improvements&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Media gallery with &lt;strong&gt;video thumbnails&lt;/strong&gt;, a confirmation before deleting pictures, and an option to open them externally.&lt;/li&gt;
@@ -79,7 +104,7 @@
 &lt;li&gt;QtIFW installer output format.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;Thank you&lt;/h2&gt;
-&lt;p&gt;Thanks to everyone who tested, reported bugs and translated. The translations were updated for this release, and there is now an English source file to make life easier for translators.&lt;/p&gt;
+&lt;p&gt;A big thank-you to everyone who tested Webcamoid, reported bugs and contributed translations. The translations have been updated for this release, and an English source file is now available to make life easier for translators.&lt;/p&gt;
 &lt;p&gt;Want to support the project and get daily builds? &lt;strong&gt;Become a sponsor:&lt;/strong&gt; &lt;a href="https://github.com/sponsors/hipersayanX"&gt;https://github.com/sponsors/hipersayanX&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Happy streaming!&lt;/p&gt;</content></entry><entry><title>Webcamoid 9.4.0 released!</title><link href="https://webcamoid.github.io/posts/2026/07/06/webcamoid-940-released/" rel="alternate"/><published>2026-07-06T00:00:00+02:00</published><updated>2026-07-06T00:00:00+02:00</updated><author><name>admin</name></author><id>tag:webcamoid.github.io,2026-07-06:/posts/2026/07/06/webcamoid-940-released/</id><summary type="html">&lt;p&gt;Live streaming to Twitch/YouTube/Kick, Local Streaming, OpenGL effect porting, and a reworked audio layer.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is a summary of everything that's happened in Webcamoid over the last year of development.&lt;/p&gt;
 &lt;h2&gt;The big one: live streaming to Twitch, YouTube, Kick, and more&lt;/h2&gt;

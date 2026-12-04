@@ -111,7 +111,7 @@
                 <h1 class="entry-title">Webcamoid 10.0.0 is here</h1>
             </header>
             <div class="post-contents">
-                <p>This is the biggest release of Webcamoid so far. We rebuilt how video is composed, reworked how recording and streaming are configured, and added ten new effects along the way. Here is what's new.</p>
+                <p>This is the biggest release of Webcamoid so far. Video composition has been completely redesigned, recording and streaming configuration have been unified, and eleven new effects have been added along the way. Here is what's new.</p>
 <h2>The headline: a real multi-source canvas</h2>
 <p>Webcamoid is no longer limited to one video source at a time. You can now show <strong>cameras, screens, files, images, text and solid colors together</strong> on a common canvas, composed on the GPU by a brand new OpenGL compositor.</p>
 <ul>
@@ -120,6 +120,12 @@
 <li><strong>Effects where you want them:</strong> apply effects to a single source or to the whole canvas, and let the effects chain rotate automatically (sequentially or randomly, at an interval you choose).</li>
 <li><strong>Audio per source:</strong> associate an audio input to each video source. Audio-reactive effects get their sound from it or from the audio mix, and Webcamoid warns you when there is no video source or no audio input.</li>
 </ul>
+<div class="img-preview">
+    <a href="/images/20261208-1/01%20-%20Video%20composition.webp">
+        <img src="/images/20261208-1/01%20-%20Video%20composition.webp" alt="Video composition" title="Video composition" />
+    </a>
+</div>
+
 <h2>Network camera, ONVIF style</h2>
 <p>Local streaming is now presented as a <strong>network camera</strong>. Under the hood it is an ONVIF (Profile S) server with WS-Discovery, so ONVIF clients can find it by themselves. It serves:</p>
 <ul>
@@ -129,16 +135,29 @@
 <li>A web page to watch the streams from any browser</li>
 </ul>
 <p>You can set the ports, enable authentication, copy the URL with one click, and follow the built-in instructions to use it as a camera in <strong>Windows 10 and 11</strong>. If there is no input, the streams keep running with your placeholder image (or noise) and silence. Stream keys, passwords and tokens are also masked in the streaming logs.</p>
+<div class="img-preview">
+    <a href="/images/20261208-1/02%20-%20Network%20camera.webp">
+        <img src="/images/20261208-1/02%20-%20Network%20camera.webp" alt="Network camera" title="Network camera" />
+    </a>
+</div>
+
 <h2>New sources</h2>
 <ul>
 <li><strong>Text source:</strong> styled text with font, colors, outline, shadow, border and background. Pick a speech, thought or shout balloon, or load the text from a file that reloads whenever it changes.</li>
 <li><strong>Color source:</strong> a solid color with configurable alpha.</li>
 </ul>
+<div class="img-preview">
+    <a href="/images/20261208-1/03%20-%20Color%20and%20text%20sources.webp">
+        <img src="/images/20261208-1/03%20-%20Color%20and%20text%20sources.webp" alt="Color and text sources" title="Color and text sources" />
+    </a>
+</div>
+
 <h2>One place for encoding settings</h2>
 <p>Recording, streaming and local streaming now share the same <strong>encoding settings</strong>: generic codec selection with hardware encoders, per-encoder options, MJPEG quality, keyframe interval and audio sampling rate. The old per-output format dialogs are gone.</p>
 <h2>Eleven new effects</h2>
-<p>Audio Level Meter, Audio Radial Warp, Cube, Disco Ball, Freeze Frame (still and loop modes), Glitch (with datamosh), Kaleidoscope, Lens Distortion, Radar, Temple and Tetromino.</p>
-<p>We also moved Edge, Emboss, GrayScale, Invert, Pixelate and Vignette from ExtraPlugins to the base plugins, so <strong>everybody</strong> gets them. In the other direction, 28 effects moved to ExtraPlugins and were ported to the OpenGL pipeline. The Rotate, Opacity and FpsControl effects are retired, replaced by per-source rotation and opacity and the canvas frame rate.</p>
+<p>Eleven new effects are now available: Audio Level Meter, Audio Radial Warp, Cube, Disco Ball, Freeze Frame (still and loop modes), Glitch (with datamosh), Kaleidoscope, Lens Distortion, Radar, Temple and Tetromino.</p>
+<p>Edge, Emboss, GrayScale, Invert, Pixelate and Vignette have also moved from ExtraPlugins to the base plugins, making them available to everyone. Meanwhile, 28 effects have moved to ExtraPlugins and have been ported to the OpenGL pipeline.</p>
+<p>The Rotate, Opacity and FpsControl effects have been retired, replaced by per-source rotation and opacity controls and the canvas frame rate.</p>
 <h2>Daily builds for sponsors</h2>
 <p>Sponsors can now get the latest development builds without leaving the app:</p>
 <ul>
@@ -148,6 +167,12 @@
 <li>Your session is stored in the system keyring: Credential Manager on Windows, Keychain on macOS (when the binary is signed), Secret Service on Linux and BSD.</li>
 </ul>
 <p>Not a sponsor yet? The Updates panel has a link to become one.</p>
+<div class="img-preview">
+    <a href="/images/20261208-1/04%20-%20Sponsors%20updates.webp">
+        <img src="/images/20261208-1/04%20-%20Sponsors%20updates.webp" alt="Sponsors updates" title="Sponsors updates" />
+    </a>
+</div>
+
 <h2>Smaller improvements</h2>
 <ul>
 <li>Media gallery with <strong>video thumbnails</strong>, a confirmation before deleting pictures, and an option to open them externally.</li>
@@ -191,7 +216,7 @@
 <li>QtIFW installer output format.</li>
 </ul>
 <h2>Thank you</h2>
-<p>Thanks to everyone who tested, reported bugs and translated. The translations were updated for this release, and there is now an English source file to make life easier for translators.</p>
+<p>A big thank-you to everyone who tested Webcamoid, reported bugs and contributed translations. The translations have been updated for this release, and an English source file is now available to make life easier for translators.</p>
 <p>Want to support the project and get daily builds? <strong>Become a sponsor:</strong> <a href="https://github.com/sponsors/hipersayanX">https://github.com/sponsors/hipersayanX</a></p>
 <p>Happy streaming!</p>
             </div>
