@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Webcamoid, The ultimate webcam suite!</title><link href="https://webcamoid.github.io/" rel="alternate"/><link href="https://webcamoid.github.io/feeds/all.atom.xml" rel="self"/><id>https://webcamoid.github.io/</id><updated>2026-12-08T00:00:00+01:00</updated><entry><title>Webcamoid 10.0.0 is here</title><link href="https://webcamoid.github.io/posts/2026/12/08/webcamoid-1000-is-here/" rel="alternate"/><published>2026-12-08T00:00:00+01:00</published><updated>2026-12-08T00:00:00+01:00</updated><author><name>admin</name></author><id>tag:webcamoid.github.io,2026-12-08:/posts/2026/12/08/webcamoid-1000-is-here/</id><summary type="html">&lt;p&gt;Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is the biggest release of Webcamoid so far. Video composition has been completely redesigned, recording and streaming configuration have been unified, and eleven new effects have been added along the way. Here is what's new.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Webcamoid, The ultimate webcam suite!</title><link href="https://webcamoid.github.io/" rel="alternate"/><link href="https://webcamoid.github.io/feeds/all.atom.xml" rel="self"/><id>https://webcamoid.github.io/</id><updated>2026-12-04T00:00:00+01:00</updated><entry><title>Webcamoid 10.0.0 is here</title><link href="https://webcamoid.github.io/posts/2026/12/04/webcamoid-1000-is-here/" rel="alternate"/><published>2026-12-04T00:00:00+01:00</published><updated>2026-12-04T00:00:00+01:00</updated><author><name>admin</name></author><id>tag:webcamoid.github.io,2026-12-04:/posts/2026/12/04/webcamoid-1000-is-here/</id><summary type="html">&lt;p&gt;Compose multiple sources on one canvas, stream to any ONVIF client, and get daily builds straight from the app.&lt;/p&gt;</summary><content type="html">&lt;p&gt;This is the biggest release of Webcamoid so far. Video composition has been completely redesigned, recording and streaming configuration have been unified, and eleven new effects have been added along the way. Here is what's new.&lt;/p&gt;
 &lt;h2&gt;The headline: a real multi-source canvas&lt;/h2&gt;
 &lt;p&gt;Webcamoid is no longer limited to one video source at a time. You can now show &lt;strong&gt;cameras, screens, files, images, text and solid colors together&lt;/strong&gt; on a common canvas, composed on the GPU by a brand new OpenGL compositor.&lt;/p&gt;
 &lt;ul&gt;
@@ -9,8 +9,8 @@
 &lt;li&gt;&lt;strong&gt;Audio per source:&lt;/strong&gt; associate an audio input to each video source. Audio-reactive effects get their sound from it or from the audio mix, and Webcamoid warns you when there is no video source or no audio input.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class="img-preview"&gt;
-    &lt;a href="/images/20261208-1/01%20-%20Video%20composition.webp"&gt;
-        &lt;img src="/images/20261208-1/01%20-%20Video%20composition.webp" alt="Video composition" title="Video composition" /&gt;
+    &lt;a href="/images/20261204-1/01%20-%20Video%20composition.webp"&gt;
+        &lt;img src="/images/20261204-1/01%20-%20Video%20composition.webp" alt="Video composition" title="Video composition" /&gt;
     &lt;/a&gt;
 &lt;/div&gt;
 
@@ -24,8 +24,8 @@
 &lt;/ul&gt;
 &lt;p&gt;You can set the ports, enable authentication, copy the URL with one click, and follow the built-in instructions to use it as a camera in &lt;strong&gt;Windows 10 and 11&lt;/strong&gt;. If there is no input, the streams keep running with your placeholder image (or noise) and silence. Stream keys, passwords and tokens are also masked in the streaming logs.&lt;/p&gt;
 &lt;div class="img-preview"&gt;
-    &lt;a href="/images/20261208-1/02%20-%20Network%20camera.webp"&gt;
-        &lt;img src="/images/20261208-1/02%20-%20Network%20camera.webp" alt="Network camera" title="Network camera" /&gt;
+    &lt;a href="/images/20261204-1/02%20-%20Network%20camera.webp"&gt;
+        &lt;img src="/images/20261204-1/02%20-%20Network%20camera.webp" alt="Network camera" title="Network camera" /&gt;
     &lt;/a&gt;
 &lt;/div&gt;
 
@@ -35,8 +35,8 @@
 &lt;li&gt;&lt;strong&gt;Color source:&lt;/strong&gt; a solid color with configurable alpha.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;div class="img-preview"&gt;
-    &lt;a href="/images/20261208-1/03%20-%20Color%20and%20text%20sources.webp"&gt;
-        &lt;img src="/images/20261208-1/03%20-%20Color%20and%20text%20sources.webp" alt="Color and text sources" title="Color and text sources" /&gt;
+    &lt;a href="/images/20261204-1/03%20-%20Color%20and%20text%20sources.webp"&gt;
+        &lt;img src="/images/20261204-1/03%20-%20Color%20and%20text%20sources.webp" alt="Color and text sources" title="Color and text sources" /&gt;
     &lt;/a&gt;
 &lt;/div&gt;
 
@@ -56,8 +56,8 @@
 &lt;/ul&gt;
 &lt;p&gt;Not a sponsor yet? The Updates panel has a link to become one.&lt;/p&gt;
 &lt;div class="img-preview"&gt;
-    &lt;a href="/images/20261208-1/04%20-%20Sponsors%20updates.webp"&gt;
-        &lt;img src="/images/20261208-1/04%20-%20Sponsors%20updates.webp" alt="Sponsors updates" title="Sponsors updates" /&gt;
+    &lt;a href="/images/20261204-1/04%20-%20Sponsors%20updates.webp"&gt;
+        &lt;img src="/images/20261204-1/04%20-%20Sponsors%20updates.webp" alt="Sponsors updates" title="Sponsors updates" /&gt;
     &lt;/a&gt;
 &lt;/div&gt;
 
