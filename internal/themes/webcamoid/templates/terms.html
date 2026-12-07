@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% set terms_title = 'Webcamoid terms of service' %}
+{% block title %}{{ terms_title }}{% endblock %}
+
+{% block meta_description %}Terms of service for using the Webcamoid website and downloading its software.{% endblock %}
+
+{% block og_url %}{{ SITEURL }}/terms/{% endblock %}
+
+{% block header %}
+    <link rel="canonical" href="{{ SITEURL }}/terms/">
+{% endblock %}
+
+{% block content %}
+    <section id="blog-articles">
+        <h1>{{ terms_title }}</h1>
+
+        <article class="blog-article">
+            <p class="post-date">Last updated: December 7, 2026</p>
+
+            <h2 id="acceptance">1. Acceptance of the terms</h2>
+            <p>
+                By accessing the Webcamoid website (<a href="https://webcamoid.github.io">webcamoid.github.io</a>) or downloading Webcamoid, you agree to these terms. If you do not agree, please do not use the website or the software.
+            </p>
+
+            <h2 id="software">2. The software</h2>
+            <p>
+                Webcamoid is free and open source software, distributed under the terms of the
+                <a target="_blank" href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License, version 3</a>
+                or the license stated in each component's source code. Your rights to use, study, modify and redistribute the software are governed by that license; nothing in these terms restricts them.
+            </p>
+            <p>
+                Some components, plugins or builds may be distributed under different licenses. Check the license included with each one.
+            </p>
+
+            <h2 id="warranty">3. No warranty</h2>
+            <p>
+                Webcamoid is provided "as is", without warranty of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose and non-infringement. You use the software at your own risk.
+            </p>
+
+            <h2 id="liability">4. Limitation of liability</h2>
+            <p>
+                To the maximum extent permitted by law, the authors and contributors of Webcamoid will not be liable for any damages, including data loss, hardware problems or any other direct or indirect damage, arising from the use of, or inability to use, the website or the software.
+            </p>
+
+            <h2 id="use">5. Use of the website and responsibility</h2>
+            <p>
+                You may use the Webcamoid software for any purpose, as guaranteed by its free software license. These terms place no restrictions on that.
+            </p>
+            <p>
+                You are solely responsible for complying with the laws that apply to you when you use the software, for example regarding recording or streaming other people. This is a reminder, not a condition of the license.
+            </p>
+            <p>
+                For the website, its downloads and its infrastructure, you agree not to disrupt them nor to try to gain unauthorized access to them.
+            </p>
+
+            <h2 id="donations">6. Donations and sponsorships</h2>
+            <p>
+                Donations and sponsorships are voluntary and help fund the development of the project. Unless stated otherwise at the time of the contribution, they are non-refundable. Contributions are handled by third-party services (GitHub Sponsors, PayPal, Patreon, Ko-fi, Liberapay and others) and are subject to those services' own terms.
+            </p>
+
+            <h2 id="third-parties">7. Third-party content and services</h2>
+            <p>
+                The website may contain links to external sites, and may display advertising or load resources from third parties. Webcamoid does not control those services and is not responsible for their content or practices. Their own terms and privacy policies apply when you use them.
+            </p>
+
+            <h2 id="trademarks">8. Trademarks</h2>
+            <p>
+                Linux is a trademark of Linus Torvalds. Windows is a trademark of Microsoft Corporation. Mac is a trademark of Apple Inc. All other names are the property of their respective owners and are used for identification purposes only.
+            </p>
+
+            <h2 id="changes">9. Changes to these terms</h2>
+            <p>
+                These terms may be updated from time to time. The date at the top of this page shows when they were last changed. Continuing to use the website or the software after a change means you accept the updated terms.
+            </p>
+
+            <h2 id="contact">10. Contact</h2>
+            <p>
+                For questions about these terms, open an issue in the
+                <a target="_blank" href="https://github.com/webcamoid/webcamoid/issues">project's issue tracker</a>.
+            </p>
+        </article>
+    </section>
+{% endblock %}
