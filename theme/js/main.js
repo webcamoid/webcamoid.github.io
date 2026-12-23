@@ -59,7 +59,7 @@ function setupDownloadButton()
     var option = os && document.querySelector('#app-download-card [role=option][data-os="' + os + '"]');
 
     button.setAttribute("href", option ? option.dataset.href : button.dataset.defaultHref);
-    label.textContent = option ? "Download for " + option.dataset.label : button.dataset.defaultLabel;
+    label.textContent = option ? "Download for " + (os === "android" ? "Android" : option.dataset.label) : button.dataset.defaultLabel;
 }
 
 /* Sets up every custom platform selector in the downloads section
